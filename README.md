@@ -1,80 +1,23 @@
-<div align="center">
-  <img 
-    src="https://github.com/TheDudeThatCode/TheDudeThatCode/blob/master/Assets/Earth.gif" 
-    height="45" 
-  />
-  <br/><br/>
-  <a href="https://git.io/typing-svg">
-    <img 
-      src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=26&duration=6000&pause=1000&center=true&vCenter=true&repeat=true&width=500&lines=Hello+World!!" 
-      alt="Typing SVG" 
-    />
-  </a>
-</div>
-
-##
-
 <p align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="profile/fullstack-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="profile/fullstack-light.svg" />
+    <img src="profile/fullstack-light.svg" alt="Hello, World! Caroline Nunes — Full Stack Developer. React, TypeScript, Node.js and AI integrations." width="100%" />
+  </picture>
 </p>
 
-```javascript
-export default {
-  name: "Caroline Nunes",
-  role: "Full Stack Developer",
-  location: "Brazil",
-  currentCompany: "Tata Consultancy Services (TCS)",
-  project: "Global project for Johnson & Johnson Vision (USA)",
-  about: `
-      Full Stack Developer at Tata Consultancy Services (TCS), contributing to a global project for Johnson & Johnson.
+[LinkedIn](https://www.linkedin.com/in/caroline-nunes-dev-frontend/) · [Email](mailto:nunescaroline905@gmail.com)
 
-      Over the past 4 years, I have been building scalable and high-performance web applications using React.js, Node.js,
-      TypeScript, and JavaScript. My work focuses on clean architecture, maintainable code, performance optimization
-      and user-centered solutions.
+I'm a **Full Stack Developer** with four years of experience, currently working at Tata Consultancy Services (TCS) on a global project for Johnson & Johnson Vision. I develop and maintain web applications using React, Next.js, Node.js, TypeScript and JavaScript, with a focus on code quality, performance and scalability.
 
-      I actively contribute to software quality through unit testing (Jest), monitoring and observability
-      (Apigee, Google Analytics), and technical documentation (Confluence). Experienced in Agile 
-      methodologies such as Scrum and Kanban, collaborating with cross-functional global teams.
+My work also involves automated testing, monitoring and observability, API integrations and technical documentation, in collaboration with international teams in an Agile environment. I enjoy exploring new technologies, learning from others and finding better ways to build software, whether at work or in my personal projects.
 
-      Passionate about continuous learning and technical growth.
-    `,
-  techStack: {
-    frontend: [
-      "React",
-      "TypeScript",
-      "JavaScript",
-      "Redux",
-      "Context API",
-      "Hooks",
-      "HTML5",
-      "CSS3",
-    ],
-    backend: [
-      "Node.js",
-      "Express",
-      "JWT",
-      "Sequelize",
-      "MySQL",
-      "PostgreSQL",
-      "MongoDB",
-      "REST APIs",
-    ],
-    testing: ["Jest", "Testing Library", "Unit Testing"],
-    devOps_and_tools: [
-      "Docker",
-      "Git",
-      "GitHub",
-      "AWS",
-      "VS Code",
-      "Terminal",
-      "Apigee",
-      "Google Analytics",
-      "Confluence",
-    ],
-  },
-  contact: {
-    email: "nunescaroline905@gmail.com",
-    linkedin: "https://www.linkedin.com/in/caroline-nunes-devfullstack/",
-  },
-};
-```
+## Technologies & tools
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="profile/technologies-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="profile/technologies-light.svg" />
+    <img src="profile/technologies-light.svg" alt="Frontend: React, Next.js, TypeScript, JavaScript (ES6+), HTML5, CSS3, Sass, Redux, Context API, Ant Design, Storybook, Tailwind CSS, shadcn/ui, Vite, PWA; Backend &amp; data: Node.js, Express, REST APIs, JWT, SQL, PostgreSQL, MySQL, MongoDB, IndexedDB, Sequelize, TypeORM, Yup, Zod, OpenAPI / Swagger; Testing &amp; quality: Jest, React Testing Library, Vitest, Supertest, Playwright, SonarQube, ESLint, Prettier, Code reviews; DevOps &amp; cloud: Docker, Docker Compose, GitHub Actions, CI/CD, AWS, Render, npm workspaces; Monitoring &amp; analytics: New Relic, Apigee, Google Analytics, Data Layer; Tools &amp; collaboration: Git, GitHub, Bitbucket, Jira, Confluence, Postman, Figma, VS Code, Agile, Scrum, Kanban; AI &amp; integrations: Gemini, Groq, Cloudflare Workers AI, Whisper, DeepL API" width="100%" />
+  </picture>
+</p>
