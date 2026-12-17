@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="profile/header-ocean.svg" width="880" alt="Caroline Nunes — Full Stack Developer. Always learning, one project at a time." />
+  <img src="profile/header-ocean.svg" width="880" alt="Caroline Nunes — Full Stack Developer. Building reliable web applications from UI to API." />
 
   <a href="https://www.linkedin.com/in/caroline-nunes-dev-frontend/">LinkedIn</a> · <a href="mailto:nunescaroline905@gmail.com">Email</a> · <a href="https://github.com/carolhn?tab=repositories">Repositories</a>
 </div>
