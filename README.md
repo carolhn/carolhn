@@ -8,7 +8,7 @@
 
 [LinkedIn](https://www.linkedin.com/in/caroline-nunes-dev-frontend/) · [Email](mailto:nunescaroline905@gmail.com)
 
-I'm a **Full Stack Developer** with four years of experience, currently working at Tata Consultancy Services (TCS) on a global project for Johnson & Johnson Vision. I develop and maintain web applications using React, Next.js, Node.js, TypeScript and JavaScript, with a focus on code quality, performance and scalability.
+I'm a Full Stack Developer with 4 years of experience, currently working at Tata Consultancy Services (TCS) on a global project for Johnson & Johnson Vision. I develop and maintain web applications using React, Next.js, Node.js, TypeScript and JavaScript, with a focus on code quality, performance and scalability.
 
 My work also involves automated testing, monitoring and observability, API integrations and technical documentation, in collaboration with international teams in an Agile environment. I enjoy exploring new technologies, learning from others and finding better ways to build software, whether at work or in my personal projects.
 
