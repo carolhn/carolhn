@@ -29,7 +29,7 @@
       <text x="79" y="48" fill="#C4B5FD" font-size="12" letter-spacing="2.8" font-weight="600">HELLO, WORLD!</text>
       <text x="38" y="108" fill="#F5F3FF" font-size="49" font-weight="750" letter-spacing="-1.5">Caroline Nunes</text>
       <text x="40" y="142" fill="#D8B4FE" font-size="23" font-weight="550">Full Stack Developer</text>
-      <text x="40" y="175" fill="#D0C5E2" font-size="16">Building reliable software from interface to API.</text>
+      <text x="40" y="175" fill="#D0C5E2" font-size="16">Always learning, one project at a time.</text>
       <g font-size="12" font-weight="600" fill="#E9D5FF">
         <rect x="40" y="195" width="64" height="27" rx="7" fill="#382355"/><text x="72" y="213" text-anchor="middle">React</text>
         <rect x="113" y="195" width="99" height="27" rx="7" fill="#382355"/><text x="162.5" y="213" text-anchor="middle">TypeScript</text>

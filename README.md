@@ -1,24 +1,38 @@
 <div align="center">
-  <img src="profile/header.svg" width="880" alt="Caroline Nunes — Full Stack Developer. Building reliable software from interface to API." />
+  <img src="profile/header.svg" width="880" alt="Caroline Nunes — Full Stack Developer. Always learning, one project at a time." />
 
-  <a href="https://www.linkedin.com/in/caroline-nunes-devfullstack/">LinkedIn</a> · <a href="mailto:nunescaroline905@gmail.com">Email</a> · <a href="https://github.com/carolhn?tab=repositories">Repositories</a>
+  <a href="https://www.linkedin.com/in/caroline-nunes-dev-frontend/">LinkedIn</a> · <a href="mailto:nunescaroline905@gmail.com">Email</a> · <a href="https://github.com/carolhn?tab=repositories">Repositories</a>
 </div>
 
 ## About me
 
-I'm a Full Stack Developer based in Brazil with **4 years of professional experience**, building web applications with React, TypeScript and Node.js. I enjoy turning complex requirements into reliable, accessible and maintainable software.
+Hi, I'm Caroline! I'm a Full Stack Developer from Brazil with **4 years of experience**. I work at Tata Consultancy Services (TCS) as part of the global Johnson & Johnson Vision team, mainly with React, Next.js, JavaScript, TypeScript and Node.js.
 
-I'm passionate about software engineering, continuous learning and exploring how AI can make useful products even better.
+I hold a degree in Business Administration, as well as a degree in Systems Analysis and Development from UNESC.
+
+One of the things I enjoy most about working with technology is that there's always something new to learn. I like exploring new tools, trying them out in my own projects and finding better ways to write and maintain code. I'm always learning from the people I work with, too.
 
 ## Professional experience
 
 **Full Stack Developer · Tata Consultancy Services (TCS)**  
-Global project for **Johnson & Johnson Vision (USA)**
+ACUVUE / MyAcuvue global project for Johnson & Johnson Vision.
 
-- Develop and maintain web applications as part of cross-functional, globally distributed teams.
-- Focus on clean architecture, performance optimization, accessibility and user-centered solutions.
-- Contribute to software quality through automated testing, monitoring and observability, and technical documentation.
-- Collaborate using Agile practices, including Scrum and Kanban.
+- Develop and maintain customer-facing web applications used across multiple countries with React, Next.js, TypeScript and Node.js.
+- Build responsive, accessible and reusable UI components, with a focus on performance and user experience.
+- Contribute to Node.js backend services and REST API integrations, and manage and troubleshoot APIs with Apigee.
+- Monitor application health, performance and errors with New Relic, supporting issue investigation and resolution.
+- Implement analytics tracking with Google Analytics and Data Layer.
+- Write and maintain unit tests with Jest and React Testing Library.
+- Maintain code quality with SonarQube and peer code reviews, and document solutions in Confluence.
+- Collaborate with international, cross-functional teams in an Agile/Scrum environment using Jira.
+
+**Frontend Developer · Silbeck Informática Ltda**  
+June 2023 – March 2024 | Santa Catarina, Brazil
+
+- Developed responsive and accessible interfaces for hospitality software using React, TypeScript, Sass and Ant Design.
+- Built reusable components and delivered new features in collaboration with designers and product teams.
+- Wrote unit tests with Jest and React Testing Library to improve reliability.
+- Used Git and GitHub and followed clean-code practices in an Agile/Scrum environment.
 
 ## Featured projects
 
@@ -26,11 +40,9 @@ Global project for **Johnson & Johnson Vision (USA)**
   <img src="profile/project-translator.svg" width="880" alt="Text Translator — published full-stack translation PWA with DeepL, offline history, automated tests and CI/CD." />
 </a>
 
-A full-stack translation application with language detection, local history, offline access to saved translations, rate limiting and caching. Built as an npm workspaces monorepo, with unit, integration and E2E tests, a **90% minimum coverage gate**, and automated deployment.
+Text Translator started as a personal project to practice technologies and explore how to build a complete application from scratch. What began as a simple text translator grew into a Progressive Web App powered by the DeepL API, with automatic language detection, translation history, offline access to saved translations and light and dark themes.
 
 [Repository](https://github.com/carolhn/text-translator-api) · [Live demo](https://text-translator-web.onrender.com/) · [Technical documentation](https://github.com/carolhn/text-translator-api#documentation)
-
-> The demo is hosted on Render; free-tier cold starts may occur.
 
 ## Currently building
 
@@ -38,7 +50,7 @@ A full-stack translation application with language detection, local history, off
   <img src="profile/project-dreamverse.svg" width="880" alt="DreamVerse — AI-powered dream interpretation platform currently in development." />
 </a>
 
-An AI-powered platform designed for dream interpretation, contextual conversations, voice transcription, image generation and a personal dream journal. I'm developing the backend in TypeScript and exploring multi-provider AI integrations and fallback strategies.
+DreamVerse is my current personal project and an opportunity to explore AI integrations. The idea is to create a platform where people can record their dreams, explore interpretations through AI, interact by text or voice, generate images and save their dreams in a personal journal. I'm currently developing the backend and experimenting with different AI providers.
 
 [Backend repository](https://github.com/carolhn/dreamverse-api)
 
@@ -46,44 +58,31 @@ An AI-powered platform designed for dream interpretation, contextual conversatio
 
 | Area | Technologies |
 | :--- | :--- |
-| **Languages** | `TypeScript` · `JavaScript` · `SQL` |
-| **Frontend** | `React` · `Redux` · `Context API` · `HTML5` · `CSS3` · `Tailwind CSS` · `shadcn/ui` · `Vite` · `PWA` |
-| **Backend** | `Node.js` · `Express` · `REST APIs` · `JWT` · `Sequelize` |
-| **Data** | `PostgreSQL` · `MySQL` · `MongoDB` · `IndexedDB` |
-| **Testing** | `Jest` · `Vitest` · `Testing Library` · `Supertest` · `Playwright` |
-| **DevOps & tools** | `Git` · `GitHub Actions` · `Docker` · `AWS` · `Render` · `OpenAPI / Swagger` · `Apigee` · `Google Analytics` · `Confluence` |
-| **AI integrations — exploring** | `Gemini` · `Groq` · `Cloudflare Workers AI` |
+| **Frontend** | `React` · `Next.js` · `TypeScript` · `JavaScript (ES6+)` · `HTML5` · `CSS3` · `Sass` · `Redux` · `Context API` · `Ant Design` · `Storybook` · `Tailwind CSS` · `shadcn/ui` · `Vite` · `PWA` |
+| **Backend & databases** | `Node.js` · `Express` · `REST APIs` · `JWT` · `SQL` · `PostgreSQL` · `MySQL` · `MongoDB` · `IndexedDB` · `Sequelize` · `TypeORM` |
+| **Testing & quality** | `Jest` · `React Testing Library` · `Vitest` · `Supertest` · `Playwright` · `SonarQube` · `Code reviews` |
+| **Monitoring & analytics** | `New Relic` · `Google Analytics` · `Data Layer` · `Apigee` |
+| **DevOps & cloud** | `Docker` · `GitHub Actions` · `CI/CD` · `AWS` · `Render` |
+| **Tools** | `Git` · `GitHub` · `Jira` · `Confluence` · `Postman` · `Figma` · `VS Code` · `OpenAPI / Swagger` |
+| **Methodologies** | `Agile` · `Scrum` · `Kanban` |
+| **AI integrations (currently exploring)** | `Gemini` · `Groq` · `Cloudflare Workers AI` |
 
 ## Engineering practices
 
 <img src="profile/engineering.svg" width="880" alt="Architecture, automated testing, CI/CD, and reliability: the engineering practices behind my projects." />
 
-- **Architecture:** modular code, clear API contracts and maintainable project structure.
-- **Quality:** unit, integration and end-to-end tests; linting, type checking and coverage gates.
-- **Delivery:** issues, branches, pull requests, automated CI/CD and deployment validation.
-- **Reliability:** input validation, rate limiting, caching, structured logs and provider fallback strategies.
+In my personal projects, I try to follow the same development practices I use at work. I organize ideas into GitHub issues, define acceptance criteria, work with branches and pull requests, and document what I'm building.
 
-## GitHub activity
+Text Translator gave me a chance to put this into practice: I organized the code as an npm workspaces monorepo, added unit, integration and end-to-end tests, configured CI/CD with a 90% minimum coverage gate, and worked with Docker, OpenAPI, caching and rate limiting.
 
-<p align="center">
-  <img src="profile/stats.svg" width="49%" alt="GitHub-visible contribution statistics." />
-  <img src="profile/languages.svg" width="49%" alt="Languages used in owned public non-fork repositories." />
-</p>
-
-<p align="center">
-  <img src="profile/heatmap.svg" width="880" alt="GitHub-visible contribution calendar." />
-  <img src="profile/heatmap-3d.svg" width="880" alt="Isometric contribution calendar, where height represents daily contributions." />
-</p>
-
-<sub>Activity cards are refreshed daily by GitHub Actions after this profile update is published. Statistics reflect data available to the workflow's GitHub token; private activity may be omitted. Language shares represent repository code size, not proficiency. See the [live contribution graph](https://github.com/carolhn#contribution-activity).</sub>
+With DreamVerse, I'm learning more about AI integrations, organizing backend services and designing fallback strategies to handle provider failures and rate limits. Working on these projects helps me learn by putting ideas into practice.
 
 ## Let's connect
 
-Feel free to reach out to talk about software development, engineering practices or new ideas.
+I enjoy exchanging ideas about software development and learning from other developers. Feel free to reach out!
 
 <div align="center">
-
-  <strong><a href="https://www.linkedin.com/in/caroline-nunes-devfullstack/">LinkedIn</a> · <a href="mailto:nunescaroline905@gmail.com">Email</a></strong>
+  <strong><a href="https://www.linkedin.com/in/caroline-nunes-dev-frontend/">LinkedIn</a> · <a href="mailto:nunescaroline905@gmail.com">Email</a></strong>
 
   <img src="profile/footer.svg" width="880" alt="Thanks for visiting — Caroline Nunes." />
 </div>

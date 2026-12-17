@@ -1,8 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="880" height="142" viewBox="0 0 880 142" role="img" aria-labelledby="title desc">
-  <title id="title">Contribution calendar</title><desc id="desc">GitHub-visible daily activity. Awaiting first refresh after publication.</desc>
-  <rect x="1" y="1" width="878" height="140" rx="14" fill="#171224" stroke="#493765"/>
-  <g font-family="system-ui, Segoe UI, sans-serif" fill="#D8CFE8">
-    <text x="22" y="32" font-size="17" font-weight="700" fill="#F5F3FF">Contribution calendar</text>
-    <path d="M22 54H858" stroke="#493765"/><circle cx="29" cy="80" r="4" fill="#C4B5FD"/><text x="41" y="85" font-size="15" font-weight="600" fill="#C4B5FD">Awaiting first refresh</text><text x="22" y="111" font-size="12" fill="#B8ADCF">GitHub-visible daily activity</text>
-  </g>
-</svg>
