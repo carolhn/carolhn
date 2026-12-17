@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="profile/header.svg" width="880" alt="Caroline Nunes — Full Stack Developer. Always learning, one project at a time." />
+  <img src="profile/header-ocean.svg" width="880" alt="Caroline Nunes — Full Stack Developer. Always learning, one project at a time." />
 
   <a href="https://www.linkedin.com/in/caroline-nunes-dev-frontend/">LinkedIn</a> · <a href="mailto:nunescaroline905@gmail.com">Email</a> · <a href="https://github.com/carolhn?tab=repositories">Repositories</a>
 </div>
@@ -37,7 +37,7 @@ June 2023 – March 2024 | Santa Catarina, Brazil
 ## Featured projects
 
 <a href="https://github.com/carolhn/text-translator-api">
-  <img src="profile/project-translator.svg" width="880" alt="Text Translator — published full-stack translation PWA with DeepL, offline history, automated tests and CI/CD." />
+  <img src="profile/project-translator-ocean.svg" width="880" alt="Text Translator — published full-stack translation PWA with DeepL, offline history, automated tests and CI/CD." />
 </a>
 
 Text Translator started as a personal project to practice technologies and explore how to build a complete application from scratch. What began as a simple text translator grew into a Progressive Web App powered by the DeepL API, with automatic language detection, translation history, offline access to saved translations and light and dark themes.
@@ -47,7 +47,7 @@ Text Translator started as a personal project to practice technologies and explo
 ## Currently building
 
 <a href="https://github.com/carolhn/dreamverse-api">
-  <img src="profile/project-dreamverse.svg" width="880" alt="DreamVerse — AI-powered dream interpretation platform currently in development." />
+  <img src="profile/project-dreamverse-ocean.svg" width="880" alt="DreamVerse — AI-powered dream interpretation platform currently in development." />
 </a>
 
 DreamVerse is my current personal project and an opportunity to explore AI integrations. The idea is to create a platform where people can record their dreams, explore interpretations through AI, interact by text or voice, generate images and save their dreams in a personal journal. I'm currently developing the backend and experimenting with different AI providers.
@@ -69,7 +69,7 @@ DreamVerse is my current personal project and an opportunity to explore AI integ
 
 ## Engineering practices
 
-<img src="profile/engineering.svg" width="880" alt="Architecture, automated testing, CI/CD, and reliability: the engineering practices behind my projects." />
+<img src="profile/engineering-ocean.svg" width="880" alt="Architecture, automated testing, CI/CD, and reliability: the engineering practices behind my projects." />
 
 In my personal projects, I try to follow the same development practices I use at work. I organize ideas into GitHub issues, define acceptance criteria, work with branches and pull requests, and document what I'm building.
 
@@ -84,5 +84,5 @@ I enjoy exchanging ideas about software development and learning from other deve
 <div align="center">
   <strong><a href="https://www.linkedin.com/in/caroline-nunes-dev-frontend/">LinkedIn</a> · <a href="mailto:nunescaroline905@gmail.com">Email</a></strong>
 
-  <img src="profile/footer.svg" width="880" alt="Thanks for visiting — Caroline Nunes." />
+  <img src="profile/footer-ocean.svg" width="880" alt="Thanks for visiting — Caroline Nunes." />
 </div>
