@@ -1,80 +1,89 @@
 <div align="center">
-  <img 
-    src="https://github.com/TheDudeThatCode/TheDudeThatCode/blob/master/Assets/Earth.gif" 
-    height="45" 
-  />
-  <br/><br/>
-  <a href="https://git.io/typing-svg">
-    <img 
-      src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=26&duration=6000&pause=1000&center=true&vCenter=true&repeat=true&width=500&lines=Hello+World!!" 
-      alt="Typing SVG" 
-    />
-  </a>
+  <img src="profile/header.svg" width="880" alt="Caroline Nunes — Full Stack Developer. Building reliable software from interface to API." />
+
+  <a href="https://www.linkedin.com/in/caroline-nunes-devfullstack/">LinkedIn</a> · <a href="mailto:nunescaroline905@gmail.com">Email</a> · <a href="https://github.com/carolhn?tab=repositories">Repositories</a>
 </div>
 
-##
+## About me
+
+I'm a Full Stack Developer based in Brazil with **4 years of professional experience**, building web applications with React, TypeScript and Node.js. I enjoy turning complex requirements into reliable, accessible and maintainable software.
+
+I'm passionate about software engineering, continuous learning and exploring how AI can make useful products even better.
+
+## Professional experience
+
+**Full Stack Developer · Tata Consultancy Services (TCS)**  
+Global project for **Johnson & Johnson Vision (USA)**
+
+- Develop and maintain web applications as part of cross-functional, globally distributed teams.
+- Focus on clean architecture, performance optimization, accessibility and user-centered solutions.
+- Contribute to software quality through automated testing, monitoring and observability, and technical documentation.
+- Collaborate using Agile practices, including Scrum and Kanban.
+
+## Featured projects
+
+<a href="https://github.com/carolhn/text-translator-api">
+  <img src="profile/project-translator.svg" width="880" alt="Text Translator — published full-stack translation PWA with DeepL, offline history, automated tests and CI/CD." />
+</a>
+
+A full-stack translation application with language detection, local history, offline access to saved translations, rate limiting and caching. Built as an npm workspaces monorepo, with unit, integration and E2E tests, a **90% minimum coverage gate**, and automated deployment.
+
+[Repository](https://github.com/carolhn/text-translator-api) · [Live demo](https://text-translator-web.onrender.com/) · [Technical documentation](https://github.com/carolhn/text-translator-api#documentation)
+
+> The demo is hosted on Render; free-tier cold starts may occur.
+
+## Currently building
+
+<a href="https://github.com/carolhn/dreamverse-api">
+  <img src="profile/project-dreamverse.svg" width="880" alt="DreamVerse — AI-powered dream interpretation platform currently in development." />
+</a>
+
+An AI-powered platform designed for dream interpretation, contextual conversations, voice transcription, image generation and a personal dream journal. I'm developing the backend in TypeScript and exploring multi-provider AI integrations and fallback strategies.
+
+[Backend repository](https://github.com/carolhn/dreamverse-api)
+
+## Tech stack
+
+| Area | Technologies |
+| :--- | :--- |
+| **Languages** | `TypeScript` · `JavaScript` · `SQL` |
+| **Frontend** | `React` · `Redux` · `Context API` · `HTML5` · `CSS3` · `Tailwind CSS` · `shadcn/ui` · `Vite` · `PWA` |
+| **Backend** | `Node.js` · `Express` · `REST APIs` · `JWT` · `Sequelize` |
+| **Data** | `PostgreSQL` · `MySQL` · `MongoDB` · `IndexedDB` |
+| **Testing** | `Jest` · `Vitest` · `Testing Library` · `Supertest` · `Playwright` |
+| **DevOps & tools** | `Git` · `GitHub Actions` · `Docker` · `AWS` · `Render` · `OpenAPI / Swagger` · `Apigee` · `Google Analytics` · `Confluence` |
+| **AI integrations — exploring** | `Gemini` · `Groq` · `Cloudflare Workers AI` |
+
+## Engineering practices
+
+<img src="profile/engineering.svg" width="880" alt="Architecture, automated testing, CI/CD, and reliability: the engineering practices behind my projects." />
+
+- **Architecture:** modular code, clear API contracts and maintainable project structure.
+- **Quality:** unit, integration and end-to-end tests; linting, type checking and coverage gates.
+- **Delivery:** issues, branches, pull requests, automated CI/CD and deployment validation.
+- **Reliability:** input validation, rate limiting, caching, structured logs and provider fallback strategies.
+
+## GitHub activity
 
 <p align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" />
+  <img src="profile/stats.svg" width="49%" alt="GitHub-visible contribution statistics." />
+  <img src="profile/languages.svg" width="49%" alt="Languages used in owned public non-fork repositories." />
 </p>
 
-```javascript
-export default {
-  name: "Caroline Nunes",
-  role: "Full Stack Developer",
-  location: "Brazil",
-  currentCompany: "Tata Consultancy Services (TCS)",
-  project: "Global project for Johnson & Johnson Vision (USA)",
-  about: `
-      Full Stack Developer at Tata Consultancy Services (TCS), contributing to a global project for Johnson & Johnson.
+<p align="center">
+  <img src="profile/heatmap.svg" width="880" alt="GitHub-visible contribution calendar." />
+  <img src="profile/heatmap-3d.svg" width="880" alt="Isometric contribution calendar, where height represents daily contributions." />
+</p>
 
-      Over the past 4 years, I have been building scalable and high-performance web applications using React.js, Node.js,
-      TypeScript, and JavaScript. My work focuses on clean architecture, maintainable code, performance optimization
-      and user-centered solutions.
+<sub>Activity cards are refreshed daily by GitHub Actions after this profile update is published. Statistics reflect data available to the workflow's GitHub token; private activity may be omitted. Language shares represent repository code size, not proficiency. See the [live contribution graph](https://github.com/carolhn#contribution-activity).</sub>
 
-      I actively contribute to software quality through unit testing (Jest), monitoring and observability
-      (Apigee, Google Analytics), and technical documentation (Confluence). Experienced in Agile 
-      methodologies such as Scrum and Kanban, collaborating with cross-functional global teams.
+## Let's connect
 
-      Passionate about continuous learning and technical growth.
-    `,
-  techStack: {
-    frontend: [
-      "React",
-      "TypeScript",
-      "JavaScript",
-      "Redux",
-      "Context API",
-      "Hooks",
-      "HTML5",
-      "CSS3",
-    ],
-    backend: [
-      "Node.js",
-      "Express",
-      "JWT",
-      "Sequelize",
-      "MySQL",
-      "PostgreSQL",
-      "MongoDB",
-      "REST APIs",
-    ],
-    testing: ["Jest", "Testing Library", "Unit Testing"],
-    devOps_and_tools: [
-      "Docker",
-      "Git",
-      "GitHub",
-      "AWS",
-      "VS Code",
-      "Terminal",
-      "Apigee",
-      "Google Analytics",
-      "Confluence",
-    ],
-  },
-  contact: {
-    email: "nunescaroline905@gmail.com",
-    linkedin: "https://www.linkedin.com/in/caroline-nunes-devfullstack/",
-  },
-};
-```
+Feel free to reach out to talk about software development, engineering practices or new ideas.
+
+<div align="center">
+
+  <strong><a href="https://www.linkedin.com/in/caroline-nunes-devfullstack/">LinkedIn</a> · <a href="mailto:nunescaroline905@gmail.com">Email</a></strong>
+
+  <img src="profile/footer.svg" width="880" alt="Thanks for visiting — Caroline Nunes." />
+</div>
