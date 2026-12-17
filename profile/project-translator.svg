@@ -1,27 +1,27 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="880" height="228" viewBox="0 0 880 228" role="img" aria-labelledby="title desc">
   <title id="title">Text Translator</title><desc id="desc">Full-stack PWA powered by DeepL. Published on Render. React, TypeScript, Express, and Vitest.</desc>
-  <defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#151122"/><stop offset="1" stop-color="#25213C"/></linearGradient><pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0v20" fill="none" stroke="#B8ABEF" opacity=".07"/></pattern></defs>
-  <rect x="1" y="1" width="878" height="226" rx="16" fill="url(#bg)" stroke="#493765"/>
+  <defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#101E29"/><stop offset="1" stop-color="#1A3447"/></linearGradient><pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0v20" fill="none" stroke="#8BCFEF" opacity=".07"/></pattern></defs>
+  <rect x="1" y="1" width="878" height="226" rx="16" fill="url(#bg)" stroke="#31545C"/>
   <rect x="533" y="16" width="330" height="196" rx="12" fill="url(#grid)"/>
   <g font-family="system-ui, Segoe UI, sans-serif">
     <rect x="24" y="25" width="155" height="27" rx="7" fill="#16382F"/><circle cx="39" cy="38.5" r="4" fill="#6EE7B7"/><text x="50" y="43" fill="#9CEBCB" font-size="12" font-weight="650" letter-spacing="1">LIVE ON RENDER</text>
-    <text x="25" y="93" fill="#F5F3FF" font-size="34" font-weight="720" letter-spacing="-.8">Text Translator</text>
-    <text x="26" y="123" fill="#C4B5FD" font-size="17">Full Stack · Progressive Web App</text>
-    <text x="26" y="152" fill="#D9D3E8" font-size="14">Translate, save, and revisit across languages.</text>
-    <path d="M26 173H493" stroke="#44365B"/>
-    <text x="26" y="197" font-size="13" font-weight="600" fill="#C9BDF4">React · TypeScript · Express · DeepL</text>
+    <text x="25" y="93" fill="#ECF8F7" font-size="34" font-weight="720" letter-spacing="-.8">Text Translator</text>
+    <text x="26" y="123" fill="#93CFF5" font-size="17">Full Stack · Progressive Web App</text>
+    <text x="26" y="152" fill="#C8D9DA" font-size="14">Translate, save, and revisit across languages.</text>
+    <path d="M26 173H493" stroke="#35515A"/>
+    <text x="26" y="197" font-size="13" font-weight="600" fill="#BFDFF2">React · TypeScript · Express · DeepL</text>
     <g>
-      <rect x="552" y="45" width="285" height="139" rx="12" fill="#100F1C" stroke="#59477B"/>
-      <rect x="552" y="45" width="285" height="29" rx="12" fill="#2F2448"/><path d="M552 74H837" stroke="#59477B"/>
-      <circle cx="567" cy="59" r="3" fill="#C4B5FD"/><circle cx="578" cy="59" r="3" fill="#8B5CF6"/><circle cx="589" cy="59" r="3" fill="#66578E"/>
-      <rect x="566" y="88" width="111" height="80" rx="8" fill="#211A34" stroke="#45355C"/>
-      <rect x="712" y="88" width="111" height="80" rx="8" fill="#242040" stroke="#6853A2"/>
-      <text x="578" y="107" font-size="11" letter-spacing="1" fill="#B4A7CF">ENGLISH</text>
-      <text x="724" y="107" font-size="11" letter-spacing="1" fill="#B4A7CF">PORTUGUESE</text>
-      <text x="578" y="135" fill="#F5F3FF" font-size="17" font-weight="600">Hello!</text>
-      <text x="724" y="135" fill="#F5F3FF" font-size="17" font-weight="600">Olá!</text>
-      <path d="M684 119h20l-6-6m6 6-6 6M704 137h-20l6-6m-6 6 6 6" stroke="#B5A1FB" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" fill="none"/>
-      <rect x="578" y="150" width="66" height="3" rx="1.5" fill="#665585"/><rect x="724" y="150" width="56" height="3" rx="1.5" fill="#8672B3"/>
+      <rect x="552" y="45" width="285" height="139" rx="12" fill="#0F202E" stroke="#456F85"/>
+      <rect x="552" y="45" width="285" height="29" rx="12" fill="#26465C"/><path d="M552 74H837" stroke="#456F85"/>
+      <circle cx="567" cy="59" r="3" fill="#93CFF5"/><circle cx="578" cy="59" r="3" fill="#58A5D6"/><circle cx="589" cy="59" r="3" fill="#426A85"/>
+      <rect x="566" y="88" width="111" height="80" rx="8" fill="#1C3444" stroke="#38586E"/>
+      <rect x="712" y="88" width="111" height="80" rx="8" fill="#1B3D53" stroke="#5180A0"/>
+      <text x="578" y="107" font-size="11" letter-spacing="1" fill="#B1CDDF">ENGLISH</text>
+      <text x="724" y="107" font-size="11" letter-spacing="1" fill="#B1CDDF">PORTUGUESE</text>
+      <text x="578" y="135" fill="#ECF8F7" font-size="17" font-weight="600">Hello!</text>
+      <text x="724" y="135" fill="#ECF8F7" font-size="17" font-weight="600">Olá!</text>
+      <path d="M684 119h20l-6-6m6 6-6 6M704 137h-20l6-6m-6 6 6 6" stroke="#93CFF5" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" fill="none"/>
+      <rect x="578" y="150" width="66" height="3" rx="1.5" fill="#4A738C"/><rect x="724" y="150" width="56" height="3" rx="1.5" fill="#6492A8"/>
     </g>
   </g>
 </svg>
